@@ -1,0 +1,26 @@
+name: Supabase keep-alive
+
+# Pings the site's keep-alive endpoint daily so the free-tier Supabase
+# project never pauses from inactivity. Runs on GitHub's infrastructure
+# (free) instead of a Vercel cron.
+on:
+  schedule:
+    - cron: "0 6 * * *" # 06:00 UTC daily
+  workflow_dispatch: {} # allow manual runs from the Actions tab
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping keep-alive endpoint
+        run: |
+          echo "Pinging keep-alive endpoint..."
+          code=$(curl -s -o /tmp/out.json -w "%{http_code}" --max-time 30 \
+            https://twinkleandblinks.com/api/cron/keep-alive)
+          echo "HTTP $code"
+          cat /tmp/out.json || true
+          echo
+          if [ "$code" != "200" ]; then
+            echo "Keep-alive ping did not return 200"
+            exit 1
+          fi
