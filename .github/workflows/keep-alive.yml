@@ -1,8 +1,8 @@
 name: Supabase keep-alive
 
-# Pings the site's keep-alive endpoint daily so the free-tier Supabase
-# project never pauses from inactivity. Runs on GitHub's infrastructure
-# (free) instead of a Vercel cron.
+# Keeps the free-tier Supabase project from pausing by generating a small
+# amount of activity every day. Runs on GitHub's infrastructure (free) and
+# pings Supabase DIRECTLY, so it does not depend on the Vercel deployment.
 on:
   schedule:
     - cron: "0 6 * * *" # 06:00 UTC daily
@@ -12,15 +12,24 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Ping keep-alive endpoint
+      - name: Ping Supabase REST API
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
         run: |
-          echo "Pinging keep-alive endpoint..."
-          code=$(curl -s -o /tmp/out.json -w "%{http_code}" --max-time 30 \
-            https://twinkleandblinks.com/api/cron/keep-alive)
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_KEY" ]; then
+            echo "SUPABASE_URL / SUPABASE_KEY secrets not set — skipping."
+            exit 0
+          fi
+          echo "Pinging Supabase to keep the project active..."
+          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 \
+            "$SUPABASE_URL/rest/v1/leads?select=id&limit=1" \
+            -H "apikey: $SUPABASE_KEY" \
+            -H "Authorization: Bearer $SUPABASE_KEY")
           echo "HTTP $code"
-          cat /tmp/out.json || true
-          echo
-          if [ "$code" != "200" ]; then
-            echo "Keep-alive ping did not return 200"
+          # 200 (rows) or 206 (partial) both mean the DB responded and is awake.
+          if [ "$code" != "200" ] && [ "$code" != "206" ]; then
+            echo "Unexpected response from Supabase"
             exit 1
           fi
+          echo "Supabase is awake."
