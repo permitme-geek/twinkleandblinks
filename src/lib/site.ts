@@ -9,6 +9,12 @@ export const SITE_DESCRIPTION =
 
 export const GOOGLE_MAPS_URL = "https://www.google.com/maps?cid=12283994993528613944";
 
+// One-click "write a review" link. Best value is the GBP short link
+// (https://g.page/r/XXXX/review) from Google Business Profile → "Ask for reviews".
+// Falls back to the Maps listing, where the Review button is prominent.
+export const GOOGLE_REVIEW_URL =
+  process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL || GOOGLE_MAPS_URL;
+
 export const ORGANIZATION = {
   name: SITE_NAME,
   legalName: "Twinkle and Blink Services",
