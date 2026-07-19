@@ -20,6 +20,153 @@ const DISCLAIMER =
 
 export const POSTS: Post[] = [
   {
+    slug: "cac-annual-returns-nigeria",
+    title: "CAC Annual Returns: What Every Nigerian Company Must File (and the Cost of Not)",
+    description:
+      "What CAC annual returns are, who must file them, what happens if you don't, and how to keep your company in good standing with the Corporate Affairs Commission.",
+    date: "2026-07-18",
+    category: "Regulatory Compliance",
+    readMinutes: 6,
+    body: [
+      {
+        type: "p",
+        text: "Incorporating your company was the easy part. Keeping it in good standing is the ongoing obligation most Nigerian business owners forget about — until they need a document from the CAC and discover their company is flagged for non-compliance. Annual returns are the single most common filing that gets missed, and the consequences build quietly year after year.",
+      },
+      { type: "h2", text: "What is an annual return?" },
+      {
+        type: "p",
+        text: "An annual return is a yearly filing every company and registered business is required to submit to the Corporate Affairs Commission (CAC). It is not a tax return — it does not go to FIRS — and it is not about how much you earned. It is a statutory confirmation that your entity still exists, is operating, and that its records (directors, members, registered address) are up to date.",
+      },
+      { type: "h2", text: "Who has to file?" },
+      {
+        type: "ul",
+        items: [
+          "Private and public limited companies (Ltd, PLC)",
+          "Companies limited by guarantee (typically NGOs and non-profits)",
+          "Registered business names (enterprises and sole proprietorships)",
+          "Incorporated trustees",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A common myth: 'my company is dormant, so I don't need to file.' Not true. As long as the entity is registered, the annual return obligation continues — even if the business did no trading that year.",
+      },
+      { type: "h2", text: "What happens if you don't file" },
+      {
+        type: "p",
+        text: "Non-filing does not trigger an immediate knock on the door, which is exactly why it is dangerous — the exposure accumulates silently. Over time, the consequences include:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Accumulated penalties that grow for each year missed.",
+          "Inability to obtain CAC documents (certified true copies, status reports) that banks, partners, and tenders require.",
+          "Your company being marked as inactive, and — in persistent cases — being struck off the register entirely.",
+          "Delays and complications when you eventually try to update directors, change your address, or wind down.",
+        ],
+      },
+      { type: "h2", text: "How to stay compliant" },
+      {
+        type: "p",
+        text: "The fix is simple discipline: know your filing date, file every year whether or not you traded, and keep your statutory records current so the return is accurate. For a business bidding on contracts or maintaining bank relationships, an up-to-date CAC status is not optional — it is the baseline everyone else checks first.",
+      },
+      { type: "callout", text: DISCLAIMER },
+    ],
+  },
+  {
+    slug: "data-protection-compliance-ndpr-ndpa-nigeria",
+    title: "Data Protection Compliance in Nigeria: NDPR, the NDPA, and What Your Business Must Do",
+    description:
+      "A practical guide to Nigerian data protection compliance — the NDPR, the Nigeria Data Protection Act, the NDPC, and the obligations every business handling personal data must meet.",
+    date: "2026-07-17",
+    category: "Data Governance",
+    readMinutes: 7,
+    body: [
+      {
+        type: "p",
+        text: "If your business collects names, phone numbers, emails, bank details, or any personal information about Nigerians — and almost every business does — you have data protection obligations. Many owners assume this only applies to big tech companies. It does not. Nigeria's data protection regime now has real teeth, and the businesses most exposed are the ones that have never thought about it.",
+      },
+      { type: "h2", text: "The framework: NDPR, the NDPA, and the NDPC" },
+      {
+        type: "p",
+        text: "Nigeria's data protection landscape rests on two pillars: the Nigeria Data Protection Regulation (NDPR), which set the original standards, and the Nigeria Data Protection Act (NDPA), which elevated data protection into primary law and established the Nigeria Data Protection Commission (NDPC) as the regulator. Together they define how organisations must collect, store, use, and protect personal data.",
+      },
+      { type: "h2", text: "Who must comply?" },
+      {
+        type: "p",
+        text: "In practice, any organisation that processes the personal data of people in Nigeria is a data controller or processor with obligations. The intensity of those obligations scales with how much data you handle and how sensitive it is — a fintech or hospital carries heavier duties than a small retailer, but neither is exempt.",
+      },
+      { type: "h2", text: "Core obligations to get right" },
+      {
+        type: "ul",
+        items: [
+          "Lawful basis and consent: collect personal data for clear, legitimate purposes and obtain valid consent where required.",
+          "Transparency: tell people what data you collect and why, usually through a privacy notice.",
+          "Security: protect personal data with appropriate technical and organisational measures.",
+          "Data protection roles: larger or higher-risk processors are expected to designate responsibility for compliance internally.",
+          "Breach response: have a plan to detect, contain, and report personal data breaches.",
+          "Regulatory filings: certain categories of data controllers have periodic compliance obligations to the NDPC.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Data protection is where good data governance pays off directly. If you already know what data you hold, where it lives, and who can access it, compliance is mostly documentation. If you don't, that mapping is the first job — and it is exactly what a metadata and data governance engagement delivers.",
+      },
+      { type: "h2", text: "Why it matters now" },
+      {
+        type: "p",
+        text: "Beyond potential penalties for non-compliance, data protection has become a commercial requirement. Enterprise clients and international partners increasingly demand evidence of a data protection programme before they will work with you. Getting this right is no longer just risk management — it is a condition for doing business with serious counterparties.",
+      },
+      { type: "callout", text: DISCLAIMER },
+    ],
+  },
+  {
+    slug: "aml-cft-compliance-fintech-nigeria",
+    title: "AML/CFT Compliance for Nigerian Fintechs: KYC, Monitoring, and What the CBN Expects",
+    description:
+      "Why fintechs face heightened AML/CFT scrutiny in Nigeria, and how to build a compliance programme — KYC, transaction monitoring, and SAR reporting — that satisfies the CBN and NFIU.",
+    date: "2026-07-16",
+    category: "AML/CFT Compliance",
+    readMinutes: 7,
+    body: [
+      {
+        type: "p",
+        text: "For a Nigerian fintech, compliance is not a back-office function — it is a licence to operate. Regulators treat payment and lending platforms as high-risk for money laundering precisely because they move value fast and at scale. A weak AML/CFT programme is one of the quickest ways to lose a banking partner, fail an examination, or stall a licence. The good news: what regulators expect is well-defined, and a strong programme is a competitive advantage.",
+      },
+      { type: "h2", text: "Why fintechs draw extra scrutiny" },
+      {
+        type: "p",
+        text: "Speed, scale, and digital onboarding are the fintech advantage — and the AML risk. Accounts open in minutes, funds move instantly, and customers are onboarded without ever being seen in person. That combination is attractive to bad actors, which is why the CBN and the NFIU (Nigeria's financial intelligence unit) hold fintechs to rigorous standards.",
+      },
+      { type: "h2", text: "The pillars of a credible programme" },
+      {
+        type: "ol",
+        items: [
+          "KYC / Customer Due Diligence: verify who your customers are at onboarding, with enhanced checks for higher-risk profiles.",
+          "Transaction monitoring: rules and thresholds that flag unusual or suspicious activity in near real time.",
+          "Suspicious transaction reporting: a clear process to file STRs/SARs with the NFIU when red flags appear.",
+          "Risk assessment: a documented view of your money-laundering risk across products, customers, and channels.",
+          "Governance and training: a designated compliance officer, board-level oversight, and staff who know what to watch for.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The most expensive mistake is treating monitoring rules as 'set and forget.' Thresholds that made sense at launch generate noise — or miss real risk — as your volumes grow. A programme that isn't tuned to your actual transaction patterns fails exactly when it is tested.",
+      },
+      { type: "h2", text: "Where fintechs get caught out" },
+      {
+        type: "p",
+        text: "Common gaps include onboarding flows that prioritise conversion over verification, monitoring that produces alerts nobody reviews, and documentation that cannot demonstrate the programme actually works. Examiners do not just ask whether you have a policy — they test whether it operates in practice.",
+      },
+      { type: "h2", text: "Build it before you need it" },
+      {
+        type: "p",
+        text: "The fintechs that scale smoothly treat AML/CFT as infrastructure built alongside the product, not a scramble ahead of an audit or a licence renewal. Done well, a clean compliance record becomes a selling point with banking partners and investors — turning a regulatory obligation into a growth asset.",
+      },
+      { type: "callout", text: DISCLAIMER },
+    ],
+  },
+  {
     slug: "scuml-registration-nigeria-guide",
     title: "SCUML Registration in Nigeria: Who Needs It and How to Get It",
     description:
