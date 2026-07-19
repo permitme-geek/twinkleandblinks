@@ -13,7 +13,7 @@ export const GOOGLE_MAPS_URL = "https://www.google.com/maps?cid=1228399499352861
 // (https://g.page/r/XXXX/review) from Google Business Profile → "Ask for reviews".
 // Falls back to the Maps listing, where the Review button is prominent.
 export const GOOGLE_REVIEW_URL =
-  process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL || GOOGLE_MAPS_URL;
+  process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL || "https://g.page/r/CTgs8_tchHmqEBM/review";
 
 export const ORGANIZATION = {
   name: SITE_NAME,
