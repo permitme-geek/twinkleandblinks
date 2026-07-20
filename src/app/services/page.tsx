@@ -159,7 +159,29 @@ export default function ServicesPage() {
           </div>
         </Reveal>
 
-        <div className="mt-16 text-center">
+        <Reveal delay={80}>
+          <div className="mt-16 rounded-xl border border-surface-border bg-surface-muted p-8 text-center">
+            <h2 className="text-xl font-bold text-brand-navy-dark">
+              Looking for support specific to your industry?
+            </h2>
+            <p className="mx-auto mt-2 max-w-2xl text-sm text-slate-600">
+              We tailor our work to the obligations your sector faces in Nigeria.
+            </p>
+            <div className="mt-6 flex flex-wrap justify-center gap-3">
+              <Link href="/solutions/fintech-compliance-nigeria" className="rounded-md border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:border-brand-navy hover:text-brand-navy">
+                Fintech
+              </Link>
+              <Link href="/solutions/oil-and-gas-compliance-nigeria" className="rounded-md border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:border-brand-navy hover:text-brand-navy">
+                Oil &amp; Gas
+              </Link>
+              <Link href="/solutions/sme-compliance-nigeria" className="rounded-md border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:border-brand-navy hover:text-brand-navy">
+                SMEs
+              </Link>
+            </div>
+          </div>
+        </Reveal>
+
+        <div className="mt-12 text-center">
           <Link
             href="/contact"
             className="gradient-cta inline-block rounded-md px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-navy/20 transition-transform duration-200 hover:scale-[1.03] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy"

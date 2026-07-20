@@ -1,12 +1,14 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { getAllPosts } from "@/lib/posts";
+import { getAllSectors } from "@/lib/sectors";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     "",
     "/about",
     "/services",
+    "/solutions",
     "/pricing",
     "/contact",
     "/book",
@@ -28,5 +30,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticEntries, ...postEntries];
+  const sectorEntries: MetadataRoute.Sitemap = getAllSectors().map((sector) => ({
+    url: `${SITE_URL}/solutions/${sector.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  return [...staticEntries, ...sectorEntries, ...postEntries];
 }
