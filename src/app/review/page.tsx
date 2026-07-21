@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
-import { GOOGLE_REVIEW_URL } from "@/lib/site";
+import ReviewButton from "@/components/ReviewButton";
 
 export const metadata: Metadata = {
   title: "Leave a Review",
@@ -38,14 +38,7 @@ export default function ReviewPage() {
             it means a great deal to our small team.
           </p>
 
-          <a
-            href={GOOGLE_REVIEW_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="gradient-cta mt-10 inline-block rounded-md px-8 py-4 text-base font-semibold text-white shadow-lg shadow-brand-navy/20 transition-transform duration-200 hover:scale-[1.03] active:scale-95"
-          >
-            Leave a Google Review
-          </a>
+          <ReviewButton />
 
           <p className="mt-8 text-sm text-slate-500">
             Prefer to share something privately, or had an issue we should fix?{" "}

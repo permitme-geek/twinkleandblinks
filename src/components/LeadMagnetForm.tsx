@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -37,6 +38,8 @@ export default function LeadMagnetForm() {
       const b = await res.json();
       setDownloadUrl(b.url || "/downloads/sme-compliance-starter-kit.pdf");
       setStatus("success");
+      trackEvent("generate_lead", { method: "lead_magnet" });
+      trackEvent("file_download", { file_name: "sme-compliance-starter-kit" });
       form.reset();
     } catch (err) {
       setStatus("error");

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -37,6 +38,7 @@ export default function ContactForm() {
       }
 
       setStatus("success");
+      trackEvent("generate_lead", { method: "contact_form" });
       form.reset();
     } catch (err) {
       setStatus("error");
