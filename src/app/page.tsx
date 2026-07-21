@@ -1,6 +1,8 @@
 import Link from "next/link";
 import HeroIllustration from "@/components/HeroIllustration";
 import Reveal from "@/components/Reveal";
+import Testimonials from "@/components/Testimonials";
+import CaseStudies from "@/components/CaseStudies";
 import {
   MetadataIcon,
   GovernanceIcon,
@@ -179,6 +181,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Testimonials />
+      <CaseStudies />
 
       <section className="border-t border-surface-border bg-white">
         <div className="mx-auto max-w-6xl px-6 py-16">
