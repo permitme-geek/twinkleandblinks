@@ -7,6 +7,8 @@ export const CALENDLY_URL =
 export const SITE_DESCRIPTION =
   "Lagos-based compliance consulting firm helping SMEs and government contractors across Nigeria with CAC, BPP, NSITF, PENCOM, ITF, SCUML, FIRS, and CBN compliance, plus data governance and AML/CFT advisory. Practitioner-led, Europe-anchored.";
 
+export const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-WEY6TR2YG7";
+
 export const GOOGLE_MAPS_URL = "https://www.google.com/maps?cid=12283994993528613944";
 
 // One-click "write a review" link. Best value is the GBP short link
