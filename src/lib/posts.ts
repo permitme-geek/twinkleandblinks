@@ -20,6 +20,168 @@ const DISCLAIMER =
 
 export const POSTS: Post[] = [
   {
+    slug: "how-to-choose-a-compliance-consultant-nigeria",
+    title: "How to Choose a Compliance Consultant in Nigeria",
+    description:
+      "What to actually look for when hiring a compliance consultant in Nigeria — practitioner experience, agency coverage, transparency, and the red flags that predict a bad engagement.",
+    date: "2026-07-21",
+    category: "Regulatory Compliance",
+    readMinutes: 6,
+    body: [
+      {
+        type: "p",
+        text: "Nigeria has no shortage of firms offering 'compliance services.' Some are one-person operations reselling CAC filing templates. Others are genuine practitioners who have sat inside the institutions they now advise. The difference matters enormously, and it is not always visible from a website or a pitch. Here is what to actually check before you sign an engagement letter.",
+      },
+      { type: "h2", text: "1. Practitioner experience, not just credentials" },
+      {
+        type: "p",
+        text: "A certificate proves someone passed an exam. It does not prove they have sat across the table from a CBN examiner, built a transaction-monitoring programme that actually caught something, or negotiated a compliance gap with a procurement officer. Ask directly: where has your team worked before this firm? A consultant who has been inside a bank, an energy company, or a regulator brings pattern recognition no course teaches.",
+      },
+      { type: "h2", text: "2. Coverage across the agencies that actually apply to you" },
+      {
+        type: "p",
+        text: "Many firms specialise narrowly — tax alone, or CAC filings alone — and refer everything else out. That fragments your compliance picture across multiple vendors who don't talk to each other. Ask whether the firm can genuinely cover the full stack relevant to your business: CAC, FIRS, NSITF, PENCOM, ITF, SCUML, and sector regulators like the CBN or NUPRC where relevant. One coordinated view is worth more than five disconnected ones.",
+      },
+      { type: "h2", text: "3. Who you actually work with" },
+      {
+        type: "p",
+        text: "It is common for a firm to pitch with senior partners and then delegate the engagement to a junior associate who has never handled your specific obligations. Ask, explicitly: who will be doing the work, day to day, and what is their experience? A boutique firm where you engage principals directly is a meaningfully different experience from a large firm where you are one file among hundreds.",
+      },
+      { type: "h2", text: "4. Transparency on pricing and scope" },
+      {
+        type: "p",
+        text: "Compliance work should be scoped clearly — what is included, what is not, and what happens if your situation is more complex than expected. Be cautious of quotes that seem too low for the stated scope; they often expand quietly once the engagement starts, or the deliverable is a template rather than a real assessment of your business.",
+      },
+      { type: "h2", text: "5. Evidence, not just promises" },
+      {
+        type: "ul",
+        items: [
+          "Can they describe a specific problem they solved for a client, in enough detail to sound real?",
+          "Do they ask about your business before quoting, or do they quote a generic package immediately?",
+          "Do they explain **why** an obligation applies to you, or just tell you it does?",
+          "Are they upfront about what they don't know, or do they claim expertise in everything?",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A genuine practitioner will usually ask more questions than they answer in a first conversation. If a firm is ready to quote a full compliance package before understanding your business, treat that as a signal, not a convenience.",
+      },
+      { type: "h2", text: "The real cost of getting this wrong" },
+      {
+        type: "p",
+        text: "A bad compliance engagement is worse than no engagement, because it creates false confidence. You believe you are covered, stop worrying about it, and the gap surfaces later — at a bank review, a tender, or an audit — when it is far more expensive to fix. Choosing carefully at the start is the cheapest part of the entire process.",
+      },
+      { type: "callout", text: DISCLAIMER },
+    ],
+  },
+  {
+    slug: "nuprc-bpp-nimasa-compliance-checklist-oil-gas-contractors",
+    title: "NUPRC, BPP, and NIMASA: A Compliance Checklist for Oil & Gas Contractors",
+    description:
+      "A practical checklist for Nigerian oil and gas contractors navigating NUPRC vendor requirements, BPP procurement compliance, and NIMASA obligations at the same time.",
+    date: "2026-07-20",
+    category: "Regulatory Compliance",
+    readMinutes: 7,
+    body: [
+      {
+        type: "p",
+        text: "Few sectors in Nigeria stack regulatory obligations as densely as oil and gas. A single contractor can simultaneously answer to NUPRC as an upstream vendor, the Bureau of Public Procurement on a government-linked tender, and NIMASA if any part of the work touches maritime logistics — each with its own registration, its own renewal cycle, and its own paperwork. Here is how to keep all three moving without losing track.",
+      },
+      { type: "h2", text: "NUPRC: vendor and operator standing" },
+      {
+        type: "ul",
+        items: [
+          "Confirm your vendor registration category and that it matches the services you actually provide.",
+          "Keep technical and financial capability documentation current — this is what gets checked first during prequalification.",
+          "Track renewal windows separately from your other certificates; NUPRC's cycle does not align with CAC or FIRS deadlines.",
+        ],
+      },
+      { type: "h2", text: "BPP: procurement compliance" },
+      {
+        type: "ul",
+        items: [
+          "Maintain a current Tax Clearance Certificate, PENCOM Compliance Certificate, NSITF evidence, and ITF Compliance Certificate — these are checked as a set, not individually.",
+          "Keep your CAC status report current; a lapsed annual return can silently invalidate an otherwise strong bid.",
+          "Ensure your registered company details are identical across every document — mismatched addresses or RC numbers are a common, avoidable disqualifier.",
+        ],
+      },
+      { type: "h2", text: "NIMASA: where maritime obligations apply" },
+      {
+        type: "ul",
+        items: [
+          "Confirm whether your scope of work triggers NIMASA registration — shipping, logistics, or marine support services usually do.",
+          "Where Nigerian content obligations apply, keep supporting documentation ready for verification.",
+          "Track NIMASA's cycle alongside NUPRC's — contractors in this sector often carry two sets of sector-specific renewals in addition to the standard statutory stack.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The failure pattern is almost always the same: each obligation is individually manageable, but tracked in isolation across different people or spreadsheets, something slips. A single consolidated compliance calendar covering all three — plus the underlying CAC, FIRS, NSITF, PENCOM, and ITF layer — is the only reliable way to stay bid-ready year-round.",
+      },
+      { type: "h2", text: "Building a calendar that actually works" },
+      {
+        type: "ol",
+        items: [
+          "List every obligation across NUPRC, BPP, NIMASA, and the statutory layer in one place, with owners and deadlines.",
+          "Set renewal reminders well ahead of expiry — 60 to 90 days, not 60 to 90 hours.",
+          "Assign a single point of accountability internally, even if the work is outsourced.",
+          "Review the full stack quarterly, not just when a tender is imminent.",
+        ],
+      },
+      { type: "callout", text: DISCLAIMER },
+    ],
+  },
+  {
+    slug: "expanding-compliance-nigeria-to-africa",
+    title: "Expanding Your Compliance Programme from Nigeria Across Africa: What Changes",
+    description:
+      "What Nigerian businesses expanding into other African markets need to know about compliance — why 'what worked in Lagos' doesn't automatically transfer, and how to build a programme that scales across jurisdictions.",
+    date: "2026-07-19",
+    category: "Regulatory Compliance",
+    readMinutes: 7,
+    body: [
+      {
+        type: "p",
+        text: "A growing number of Nigerian businesses — fintechs especially, but also professional services and trading firms — are expanding into Ghana, Kenya, and other African markets. The instinct is often to assume that a compliance programme built for Nigeria simply needs light adjustment elsewhere. It does not. Each jurisdiction has its own regulators, its own AML/CFT regime, its own data protection law, and its own procurement rules. Treating them as variations on Nigeria is one of the most common — and most expensive — mistakes in cross-border expansion.",
+      },
+      { type: "h2", text: "What does not transfer automatically" },
+      {
+        type: "ul",
+        items: [
+          "Your Nigerian SCUML or CBN-aligned AML/CFT programme does not satisfy another country's financial intelligence unit — each has its own registration and reporting regime.",
+          "NDPR/NDPA compliance in Nigeria does not equal compliance with Ghana's Data Protection Act, Kenya's Data Protection Act, or any other jurisdiction's framework — the obligations, the regulator, and the penalties all differ.",
+          "Corporate registration and annual filing obligations are entirely separate systems — a CAC-equivalent registration is required in each new jurisdiction, on its own timeline.",
+          "Local content and procurement rules, where relevant, are jurisdiction-specific and are not satisfied by Nigerian equivalents.",
+        ],
+      },
+      { type: "h2", text: "What does transfer: the discipline, not the detail" },
+      {
+        type: "p",
+        text: "The genuine advantage a Nigerian business carries into a new African market is not a portable compliance programme — it is portable discipline. A firm that has learned to map obligations systematically, build a compliance calendar, and treat regulatory relationships seriously in Lagos will do the same work faster in Accra or Nairobi than a firm starting from zero. The framework travels; the specifics do not.",
+      },
+      { type: "h2", text: "Building a compliance approach that scales" },
+      {
+        type: "ol",
+        items: [
+          "Map the new jurisdiction's regulatory landscape before you operate there, not after — the equivalents of your CAC, FIRS, AML regulator, and data protection authority.",
+          "Budget for local registration and local advisory support; assume nothing is a one-time cost that transfers from Nigeria.",
+          "Keep a single, consolidated view of obligations across every jurisdiction you operate in, rather than a separate, disconnected process per country.",
+          "Bring the discipline that worked at home — a real compliance calendar, not an ad hoc response to problems as they surface.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The firms that expand successfully treat each new African market as its own compliance project from day one — resourced, mapped, and tracked — rather than an extension of what already works in Nigeria. That single mindset shift avoids most of the expensive surprises.",
+      },
+      { type: "h2", text: "Why this matters now" },
+      {
+        type: "p",
+        text: "As African fintech, trade, and services integration deepens, more Nigerian businesses will operate across borders long before they build in-house multi-jurisdiction compliance capability. A practitioner-led adviser with genuine cross-jurisdictional grounding — not just a Nigerian firm applying local knowledge broadly — is what closes that gap credibly.",
+      },
+      { type: "callout", text: DISCLAIMER },
+    ],
+  },
+  {
     slug: "cac-annual-returns-nigeria",
     title: "CAC Annual Returns: What Every Nigerian Company Must File (and the Cost of Not)",
     description:
