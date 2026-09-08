@@ -18,7 +18,165 @@ export type Post = {
 const DISCLAIMER =
   "This article is general educational guidance, not legal or tax advice. Regulatory requirements, thresholds, and deadlines change and vary by business type — confirm current obligations with the relevant authority or a qualified adviser before acting.";
 
+const FORENSIC_DISCLAIMER =
+  "This article is general educational guidance on metadata and digital forensics, not legal advice on evidentiary admissibility. Metadata findings should be independently verified by qualified counsel before being relied on for legal, insurance, or regulatory purposes.";
+
 export const POSTS: Post[] = [
+  {
+    slug: "hidden-metadata-photos-videos-documents-privacy-risk",
+    title: "The Hidden Metadata in Your Photos, Videos, and Documents — and Why It's a Privacy Risk",
+    description:
+      "Every photo, video, and PDF your business shares carries hidden metadata — GPS coordinates, device details, author names. Here's what it reveals and why it matters for Nigerian businesses.",
+    date: "2026-09-08",
+    category: "Data Governance",
+    readMinutes: 6,
+    body: [
+      {
+        type: "p",
+        text: "Most businesses think carefully about what appears in the visible content of a file — the wording of a document, the composition of a photo — and never think about what travels invisibly alongside it. Every photo, video, and PDF carries a second layer of information called metadata, and it routinely reveals far more than the person sharing it realizes.",
+      },
+      { type: "h2", text: "What is metadata, actually?" },
+      {
+        type: "p",
+        text: "Metadata is data about data — information embedded in a file by the device or software that created it, separate from the visible content. You don't see it when you view the photo or read the document, but it travels with the file everywhere it goes, including when you upload it to a website, email it to a client, or post it on social media.",
+      },
+      { type: "h2", text: "What it can reveal about you or your business" },
+      {
+        type: "ul",
+        items: [
+          "**GPS coordinates** — the exact location where a photo or video was captured, often precise to a few metres.",
+          "**Device information** — camera or phone make, model, and sometimes a serial number.",
+          "**Timestamps** — precisely when a file was created and last modified.",
+          "**Author or owner name** — frequently the real name tied to the device or software account that created the file.",
+          "**Software history** — what editing tools touched the file, and when.",
+        ],
+      },
+      { type: "h2", text: "Where this becomes a business risk, not just a personal one" },
+      {
+        type: "p",
+        text: "A business that publishes marketing photos, uploads scanned documents, or shares PDFs with external parties is routinely distributing metadata it never reviewed. A product photo taken at your office can quietly disclose its GPS location. A contract PDF can embed the real name of the staff member who drafted it, tied to their personal device account. None of this is visible on screen — which is exactly why it goes unnoticed until it becomes a problem.",
+      },
+      {
+        type: "callout",
+        text: "Personal data isn't limited to what sits in your customer database. Under Nigeria's data protection framework, personal data embedded in ordinary files you distribute — GPS tags, device identifiers, author names — is still personal data, and the same security and minimisation obligations apply to it.",
+      },
+      { type: "h2", text: "A quick self-check" },
+      {
+        type: "ol",
+        items: [
+          "Pick a photo or PDF your business has published or sent externally in the last month.",
+          "Check its metadata fields (basic EXIF viewers are freely available; a proper audit uses forensic-grade tooling).",
+          "Look specifically for GPS coordinates, device serial numbers, and personal names.",
+          "If you find any of these on a file with no legitimate reason to disclose them, that's your answer.",
+        ],
+      },
+      { type: "h2", text: "Fixing it" },
+      {
+        type: "p",
+        text: "The fix itself is simple: strip metadata from files before they leave the organisation, as a standard step before publishing or sending externally — not an afterthought applied only after something goes wrong. For a one-off batch, this can be done directly. For an ongoing publishing workflow, it's worth building into the process itself so it happens by default, not by memory.",
+      },
+      { type: "callout", text: FORENSIC_DISCLAIMER },
+    ],
+  },
+  {
+    slug: "metadata-digital-forensics-file-authenticity-guide",
+    title: "Metadata and Digital Forensics: How File Data Verifies Authenticity",
+    description:
+      "How forensic metadata analysis is used to verify when, where, and how a file was created or modified — and what it can and can't prove.",
+    date: "2026-09-08",
+    category: "Digital Forensics",
+    readMinutes: 7,
+    body: [
+      {
+        type: "p",
+        text: "When a photo's authenticity is in question — was it taken when the sender claims, has it been edited, does its origin match the story attached to it — the answer is often hiding in the file's metadata, not its visible content. Digital forensic metadata analysis is the practice of extracting and interpreting that hidden layer to establish a file's real history.",
+      },
+      { type: "h2", text: "What forensic metadata analysis actually looks at" },
+      {
+        type: "ul",
+        items: [
+          "**Creation vs. modification timestamps** — a mismatch, or a modification date suspiciously close to when the file was submitted, is a signal worth investigating.",
+          "**Editing software traces** — metadata often retains a record of what software last touched a file, which is difficult to erase completely without specialised tools.",
+          "**Device consistency** — whether the claimed source device matches the device signature embedded in the file.",
+          "**GPS and location plausibility** — whether embedded location data is consistent with the claimed circumstances.",
+        ],
+      },
+      { type: "h2", text: "Where this matters for Nigerian businesses" },
+      {
+        type: "ul",
+        items: [
+          "**Legal and litigation support** — establishing whether a photo or document is what it claims to be, before it becomes part of a dispute.",
+          "**Insurance claims** — confirming when and where a photo was actually taken, a common point of dispute in claims verification.",
+          "**Brand and IP protection** — identifying unauthorised use or alteration of original content.",
+          "**Corporate security** — auditing outbound files before publication to check for unintended data exposure or signs of tampering.",
+        ],
+      },
+      { type: "h2", text: "What metadata can and can't tell you" },
+      {
+        type: "p",
+        text: "Metadata analysis is genuinely powerful at surfacing strong indicators — inconsistent timestamps, editing software fingerprints, device mismatches. It is not, on its own, definitive proof of intent, and it is not a substitute for a qualified forensic expert's full assessment when the stakes are high. Good forensic reporting is honest about this distinction rather than overstating its conclusions.",
+      },
+      {
+        type: "callout",
+        text: "Metadata findings are strong investigative leads, not standalone legal verdicts. Whether a specific finding is admissible or sufficient for your purpose depends on your jurisdiction and the nature of the matter — that judgment call belongs with qualified legal counsel, not the metadata report alone.",
+      },
+      { type: "h2", text: "Building a basic internal process" },
+      {
+        type: "ol",
+        items: [
+          "Before relying on a photo or document as evidence internally, extract and log its metadata rather than taking the file at face value.",
+          "Flag any timestamp, device, or location inconsistency for closer review before the file is used in a decision.",
+          "For anything destined for legal, insurance, or regulatory use, escalate to a full forensic report rather than an informal check.",
+          "Keep the raw extracted metadata alongside your findings — it's what allows an independent party to verify your conclusions later.",
+        ],
+      },
+      { type: "callout", text: FORENSIC_DISCLAIMER },
+    ],
+  },
+  {
+    slug: "metadata-hygiene-ndpr-ndpa-data-governance-blind-spot",
+    title: "Metadata Hygiene: The NDPR/NDPA Blind Spot in Your Data Governance Programme",
+    description:
+      "Most data governance programmes map databases and CRM records as personal data — and overlook that ordinary shared photos and documents carry personal data too, via their metadata.",
+    date: "2026-09-08",
+    category: "Data Governance",
+    readMinutes: 6,
+    body: [
+      {
+        type: "p",
+        text: "If you've mapped your data governance programme against the NDPR and the NDPA, you've likely inventoried your customer database, your CRM, and your internal HR records as the places personal data lives. Fewer programmes extend that same discipline to the photos, scanned documents, and PDFs the business shares every day — even though those files routinely carry personal data of their own, embedded as metadata.",
+      },
+      { type: "h2", text: "The obligation most programmes miss" },
+      {
+        type: "p",
+        text: "A product photo, a signed contract scan, or a marketing PDF looks like ordinary business content. But its metadata can contain GPS coordinates, device identifiers, and the real name of whoever created it — all of which qualifies as personal data under the same framework that governs your customer records. A governance programme that only maps structured databases has a blind spot exactly here.",
+      },
+      { type: "h2", text: "Why this is a real NDPR/NDPA exposure" },
+      {
+        type: "ul",
+        items: [
+          "**Transparency** — you cannot honestly tell people what personal data you process if you don't know what's embedded in the files you distribute.",
+          "**Security** — unstripped metadata in files sent to third parties can leak internal staff identities and device details outside your control.",
+          "**Data minimisation** — there is rarely a legitimate business reason to retain author names or device identifiers on a public-facing file, which puts them at odds with the minimisation principle by default.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "As the NDPR/NDPA guide on this site notes, data protection is where good data governance pays off directly — and the reverse is also true. If your governance programme hasn't mapped file metadata, that gap won't show up until an external party (or a regulator) finds it for you.",
+      },
+      { type: "h2", text: "A practical fix" },
+      {
+        type: "ol",
+        items: [
+          "Inventory the file types your business regularly shares externally — marketing assets, contracts, reports, scanned documents.",
+          "Add a metadata-review step to your publishing workflow before any file leaves the organisation, not as a one-off cleanup exercise.",
+          "Spot-check periodically rather than assuming a policy is being followed in practice — examiners test whether controls actually operate, not just whether they're written down.",
+          "Where the volume is too high to check manually, this is exactly the kind of control worth automating or outsourcing rather than skipping.",
+        ],
+      },
+      { type: "callout", text: FORENSIC_DISCLAIMER },
+    ],
+  },
   {
     slug: "how-to-choose-a-compliance-consultant-nigeria",
     title: "How to Choose a Compliance Consultant in Nigeria",
