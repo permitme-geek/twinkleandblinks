@@ -33,7 +33,7 @@ export const POSTS: Post[] = [
     body: [
       {
         type: "p",
-        text: "From 4 January 2027, the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) will process petroleum liquid import permits and gas import and offtake permits only through its ALPAS portal. If your business relies on these permits, the time to prepare is now, not after your first January application stalls.",
+        text: "From 4 January 2027, the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) will process petroleum liquid import permits and gas import and offtake permits only through its ALPAS portal. This is a firm cut-over: applications initiated anywhere else will not be processed for these permits. Prepare now, not after your first January cargo is at risk.",
       },
       {
         type: "h2",
@@ -41,7 +41,7 @@ export const POSTS: Post[] = [
       },
       {
         type: "p",
-        text: "According to NMDPRA's notice to stakeholders, two familiar portals are giving way to one, at alpas.nmdpra.gov.ng.",
+        text: "NMDPRA has officially notified stakeholders that two familiar portals are giving way to one, at alpas.nmdpra.gov.ng.",
       },
       {
         type: "ul",
@@ -67,7 +67,7 @@ export const POSTS: Post[] = [
       },
       {
         type: "p",
-        text: "A new portal can expose old gaps: outdated company records, expired documents and logins held by one person who is on leave. With the year-end break falling just before go-live, we recommend completing these steps in December.",
+        text: "A new portal can expose old gaps: outdated company records, expired documents and logins held by one person who is on leave. With the year-end break falling just before go-live, complete these steps in December.",
       },
       {
         type: "ol",
@@ -102,11 +102,11 @@ export const POSTS: Post[] = [
       },
       {
         type: "p",
-        text: "**Do not wait for January.** Book a free consultation below, call +234 806 313 3133 or email info@twinkleandblinks.com.",
+        text: "**Be ready before 4 January. Let Twinkle and Blink Services lead your transition.** Book a free consultation below, call +234 806 313 3133 or email info@twinkleandblinks.com.",
       },
       {
         type: "callout",
-        text: "Twinkle and Blink Services is an independent consultancy and is not affiliated with NMDPRA. Permit decisions rest solely with the Authority. This article is general information based on NMDPRA's stakeholder notice; follow the Authority's latest instructions.",
+        text: "Twinkle and Blink Services is an independent consultancy and is not affiliated with NMDPRA. Permit decisions rest solely with the Authority. This article is based on NMDPRA's official stakeholder notice; follow the Authority's latest instructions.",
       },
     ],
   },
