@@ -23,6 +23,94 @@ const FORENSIC_DISCLAIMER =
 
 export const POSTS: Post[] = [
   {
+    slug: "nmdpra-alpas-portal-import-permit-migration",
+    title: "NMDPRA Moves Import Permits to ALPAS: What Operators Must Do Before 4 January 2027",
+    description:
+      "NMDPRA is moving petroleum liquid import and gas import and offtake permits to the ALPAS portal from 4 January 2027. Here is how to get ready.",
+    date: "2026-12-08",
+    category: "Regulatory Compliance",
+    readMinutes: 4,
+    body: [
+      {
+        type: "p",
+        text: "From 4 January 2027, the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) will process petroleum liquid import permits and gas import and offtake permits only through its ALPAS portal. If your business relies on these permits, the time to prepare is now, not after your first January application stalls.",
+      },
+      {
+        type: "h2",
+        text: "What is changing",
+      },
+      {
+        type: "p",
+        text: "According to NMDPRA's notice to stakeholders, two familiar portals are giving way to one, at alpas.nmdpra.gov.ng.",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Petroleum liquids import permits** move from impex.nmdpra.gov.ng to ALPAS.",
+          "**Gas import and offtake permits** move from impexgas.nmdpra.gov.ng to ALPAS.",
+          "Only applications initiated on ALPAS will be processed for these permits from the go-live date.",
+          "IMPEX and IMPEXGas will remain accessible after that date for historical data only.",
+          "A test environment is open for familiarisation. Demo applications and data submitted there will not count towards any official permit.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Who should act",
+      },
+      {
+        type: "p",
+        text: "Importers of petroleum liquids, gas importers and gas offtakers are directly affected. Their compliance, supply, finance and operations teams should all know about the change, as should anyone who prepares or tracks applications on their behalf.",
+      },
+      {
+        type: "h2",
+        text: "Your readiness checklist",
+      },
+      {
+        type: "p",
+        text: "A new portal can expose old gaps: outdated company records, expired documents and logins held by one person who is on leave. With the year-end break falling just before go-live, we recommend completing these steps in December.",
+      },
+      {
+        type: "ol",
+        items: [
+          "**Map your permit pipeline.** List current permits, expiry dates, planned cargoes and applications due in the first quarter of 2027.",
+          "**Settle pending applications.** Confirm with NMDPRA how applications still open on IMPEX or IMPEXGas at go-live will be treated.",
+          "**Test ALPAS.** Use the test environment in NMDPRA's stakeholder notice, review the User Guide and open the \"Petroleum Products Import & Gas (Offtake) Permit\" section.",
+          "**Report problems early.** Send NMDPRA's feedback form to IMPEX1@nmdpra.gov.ng.",
+          "**Assign access and responsibility.** Decide who prepares, reviews, pays and submits, and name a backup for each.",
+          "**Clean up your records.** Check company details, licences and supporting documents for accuracy and validity, and keep copies of your IMPEX history.",
+          "**Speak to your bank.** The IMPEXGas portal currently requires sponsoring banks to upload supporting financial documents directly. Confirm how this will work on ALPAS.",
+          "**Watch for imitation sites.** Check every web address and email sender before entering login or payment details.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How Twinkle and Blink Services can help",
+      },
+      {
+        type: "p",
+        text: "Twinkle and Blink Services helps organisations get their people, documents and data ready before a regulatory change becomes an operational delay. Our support for the ALPAS transition includes:",
+      },
+      {
+        type: "ul",
+        items: [
+          "**Readiness assessment:** a review of your permits, pending applications, documents and internal responsibilities.",
+          "**Document and data clean-up:** organising company records and supporting documents so they are current, consistent and easy to retrieve.",
+          "**Transition support:** guiding your team through the test environment and recording issues to raise with NMDPRA.",
+          "**Application preparation:** helping you assemble and quality-check submissions after go-live.",
+          "**Data governance:** setting access controls, record retention and audit trails around your permit information.",
+        ],
+      },
+      {
+        type: "p",
+        text: "**Do not wait for January.** Book a free consultation below, call +234 806 313 3133 or email info@twinkleandblinks.com.",
+      },
+      {
+        type: "callout",
+        text: "Twinkle and Blink Services is an independent consultancy and is not affiliated with NMDPRA. Permit decisions rest solely with the Authority. This article is general information based on NMDPRA's stakeholder notice; follow the Authority's latest instructions.",
+      },
+    ],
+  },
+  {
     slug: "hidden-metadata-photos-videos-documents-privacy-risk",
     title: "The Hidden Metadata in Your Photos, Videos, and Documents — and Why It's a Privacy Risk",
     description:
