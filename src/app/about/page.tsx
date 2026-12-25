@@ -17,7 +17,7 @@ const PERSONAS = [
     title: "The newly registered operator",
     role: "Founder or Head of Operations at a new oil & gas, fintech, or government-contracting entity",
     Icon: OilGasIcon,
-    body: "You've just incorporated and don't yet know the full shape of your first CAC, FIRS, and sector-specific compliance cycle. We map every obligation before it becomes a missed deadline.",
+    body: "You've just incorporated and don't yet know the full shape of your first CAC, tax, and sector-specific compliance cycle. We map every obligation before it becomes a missed deadline.",
   },
   {
     title: "The compliance lead without a team",

@@ -3,7 +3,7 @@ import LeadMagnetForm from "@/components/LeadMagnetForm";
 import Reveal from "@/components/Reveal";
 
 const description =
-  "Free download: the SME Compliance Starter Kit — a first-year regulatory checklist for newly registered Nigerian companies covering CAC, FIRS, NSITF, PENCOM, ITF, and SCUML.";
+  "Free download: the SME Compliance Starter Kit — a first-year regulatory checklist for newly registered Nigerian companies covering CAC, tax (NRS, formerly FIRS), NSITF, PENCOM, ITF, and SCUML.";
 
 export const metadata: Metadata = {
   title: "Free SME Compliance Starter Kit (Nigeria)",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const INCLUDES = [
   "A first-year checklist for every core regulator",
   "CAC corporate filing and annual return obligations",
-  "FIRS tax registration and VAT/CIT filing basics",
+  "Tax registration with the Nigeria Revenue Service (formerly FIRS) and VAT/CIT filing basics",
   "NSITF, PENCOM, and ITF registration and contributions",
   "SCUML registration guidance for DNFBPs",
   "A clear next step to close your compliance gaps",

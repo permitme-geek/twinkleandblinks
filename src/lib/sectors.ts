@@ -18,7 +18,7 @@ export const SECTORS: Sector[] = [
     name: "Fintechs",
     metaTitle: "Fintech Compliance in Nigeria",
     description:
-      "Compliance support for Nigerian fintechs — CBN guidelines, AML/CFT and KYC, NDPR/NDPA data protection, and SCUML. Build a programme that satisfies regulators and scales with your product.",
+      "Compliance support for Nigerian fintechs — CBN guidelines, AML/CFT and KYC, NDPA data protection, and SCUML. Build a programme that satisfies regulators and scales with your product.",
     eyebrow: "Industry Solutions",
     h1: "Compliance that keeps your fintech licensed and scaling.",
     intro:
@@ -32,12 +32,12 @@ export const SECTORS: Sector[] = [
     obligations: [
       { name: "AML/CFT & KYC", detail: "Customer due diligence, transaction monitoring, and suspicious transaction reporting to the NFIU." },
       { name: "CBN Guidelines", detail: "Alignment with the licensing conditions and regulatory guidelines that govern your product category." },
-      { name: "Data Protection (NDPR/NDPA)", detail: "Lawful processing, consent, security, and breach handling for customer data." },
+      { name: "Data Protection (NDPA / GAID)", detail: "Lawful processing, consent, security, and breach handling for customer data." },
       { name: "SCUML", detail: "Registration where your activities fall within designated non-financial business categories." },
     ],
     services: [
       { title: "AML/CFT Compliance", detail: "Programme design, transaction monitoring tuned to your volumes, KYC optimisation, and SAR support." },
-      { title: "Data Governance", detail: "NDPR/NDPA-aligned data protection frameworks that hold up to enterprise and partner due diligence." },
+      { title: "Data Governance", detail: "NDPA-aligned data protection frameworks that hold up to enterprise and partner due diligence." },
       { title: "Regulatory Consulting", detail: "A clear map of your CBN, NFIU, and CAC obligations, with the systems to meet them consistently." },
     ],
     keywords: [
@@ -45,7 +45,7 @@ export const SECTORS: Sector[] = [
       "CBN compliance fintech",
       "AML CFT fintech Nigeria",
       "KYC compliance Nigeria",
-      "NDPR compliance fintech",
+      "NDPA compliance fintech",
     ],
   },
   {
@@ -53,7 +53,7 @@ export const SECTORS: Sector[] = [
     name: "Oil & Gas",
     metaTitle: "Oil & Gas Compliance in Nigeria",
     description:
-      "Compliance and vendor-readiness support for Nigerian oil and gas operators and contractors — NUPRC/DPR, NIMASA, local content, procurement, and the statutory certificates every bid requires.",
+      "Compliance and vendor-readiness support for Nigerian oil and gas operators and contractors — NUPRC, NMDPRA, NIMASA, local content, procurement, and the statutory certificates every bid requires.",
     eyebrow: "Industry Solutions",
     h1: "Vendor-ready compliance for the energy sector.",
     intro:
@@ -61,13 +61,13 @@ export const SECTORS: Sector[] = [
     painPoints: [
       "Multi-agency requirements pulling in different directions on different timelines",
       "Statutory certificates expiring just before a major bid",
-      "Newly registered vendors unsure what NUPRC/DPR and procurement actually require",
+      "Newly registered vendors unsure what NUPRC, NMDPRA and procurement actually require",
       "Inconsistent corporate details across filings that trip up due diligence",
     ],
     obligations: [
-      { name: "NUPRC / DPR", detail: "Sector vendor and operator requirements for participating in the upstream petroleum industry." },
+      { name: "NUPRC / NMDPRA", detail: "Requirements for upstream (NUPRC) and midstream and downstream (NMDPRA) petroleum activities, including vendor permits and licensing." },
       { name: "Procurement (BPP)", detail: "Bureau of Public Procurement compliance and the certificate stack every government bid requires." },
-      { name: "Statutory Certificates", detail: "CAC, FIRS tax clearance, PENCOM, NSITF, and ITF compliance — kept current, not scrambled." },
+      { name: "Statutory Certificates", detail: "CAC, tax clearance, PENCOM, NSITF, and ITF compliance — kept current, not scrambled." },
       { name: "NIMASA & Local Content", detail: "Maritime and Nigerian content obligations where your operations require them." },
     ],
     services: [
@@ -78,7 +78,7 @@ export const SECTORS: Sector[] = [
     keywords: [
       "oil and gas compliance Nigeria",
       "NUPRC vendor compliance",
-      "DPR compliance Nigeria",
+      "NMDPRA compliance Nigeria",
       "procurement compliance oil and gas",
       "government contract compliance Nigeria",
     ],
@@ -88,7 +88,7 @@ export const SECTORS: Sector[] = [
     name: "SMEs",
     metaTitle: "SME Compliance in Nigeria",
     description:
-      "Practical, affordable compliance support for Nigerian SMEs — CAC annual returns, FIRS tax, NSITF, PENCOM, ITF, and SCUML. Senior advice without Big Four fees.",
+      "Practical, affordable compliance support for Nigerian SMEs — CAC annual returns, tax, NSITF, PENCOM, ITF, and SCUML. Senior advice without Big Four fees.",
     eyebrow: "Industry Solutions",
     h1: "Serious compliance support, built for SME budgets.",
     intro:
@@ -101,7 +101,7 @@ export const SECTORS: Sector[] = [
     ],
     obligations: [
       { name: "CAC Annual Returns", detail: "Yearly filings that keep your company active and your documents obtainable." },
-      { name: "FIRS Tax & VAT", detail: "TIN, VAT registration and filing, and Companies Income Tax returns." },
+      { name: "Tax & VAT (NRS, formerly FIRS)", detail: "TIN, VAT registration and filing, and Companies Income Tax returns." },
       { name: "Employer Schemes", detail: "NSITF, PENCOM, and ITF registration and contributions once you have staff." },
       { name: "SCUML", detail: "Registration if your business is a designated non-financial business or profession." },
     ],

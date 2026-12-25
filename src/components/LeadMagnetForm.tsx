@@ -23,6 +23,7 @@ export default function LeadMagnetForm() {
       name: (form.elements.namedItem("name") as HTMLInputElement).value,
       email: (form.elements.namedItem("email") as HTMLInputElement).value,
       company: (form.elements.namedItem("company") as HTMLInputElement).value,
+      website: (form.elements.namedItem("website") as HTMLInputElement).value,
     };
 
     try {
@@ -68,23 +69,29 @@ export default function LeadMagnetForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+      <div aria-hidden="true" className="absolute -left-[9999px]">
+        <label>
+          Leave this field empty
+          <input name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       <div>
         <label htmlFor="lm-name" className="block text-sm font-medium text-slate-700">
           Name <span aria-hidden="true" className="text-brand-red">*</span>
         </label>
-        <input id="lm-name" name="name" autoComplete="name" required className={inputClass} />
+        <input id="lm-name" name="name" autoComplete="name" maxLength={100} required className={inputClass} />
       </div>
       <div>
         <label htmlFor="lm-email" className="block text-sm font-medium text-slate-700">
           Work Email <span aria-hidden="true" className="text-brand-red">*</span>
         </label>
-        <input id="lm-email" name="email" type="email" autoComplete="email" required className={inputClass} />
+        <input id="lm-email" name="email" type="email" autoComplete="email" maxLength={254} required className={inputClass} />
       </div>
       <div>
         <label htmlFor="lm-company" className="block text-sm font-medium text-slate-700">
           Company
         </label>
-        <input id="lm-company" name="company" autoComplete="organization" className={inputClass} />
+        <input id="lm-company" name="company" autoComplete="organization" maxLength={150} className={inputClass} />
       </div>
 
       {status === "error" && (
@@ -99,7 +106,8 @@ export default function LeadMagnetForm() {
         {status === "submitting" ? "Sending..." : "Send me the free kit"}
       </button>
       <p className="text-xs text-slate-400">
-        We&apos;ll email you the PDF and occasional compliance updates. Unsubscribe anytime.
+        We&apos;ll email you the PDF and occasional compliance updates. Unsubscribe anytime. See our{" "}
+        <a href="/privacy" className="underline">privacy notice</a>.
       </p>
     </form>
   );

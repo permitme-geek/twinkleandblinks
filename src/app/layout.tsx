@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StructuredData from "@/components/StructuredData";
 import CookieConsent from "@/components/CookieConsent";
+import AnnouncementBar from "@/components/AnnouncementBar";
 import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from "@/lib/site";
 
 const lexend = Lexend({
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
     "AML CFT compliance Nigeria",
     "regulatory compliance consulting Nigeria",
     "metadata intelligence",
-    "NDPR compliance",
+    "NDPA compliance",
     "CBN compliance advisory",
     "digital forensics Nigeria",
     "Twinkle and Blink",
@@ -51,6 +52,7 @@ export const metadata: Metadata = {
   publisher: SITE_NAME,
   alternates: {
     canonical: "/",
+    types: { "application/rss+xml": "/feed.xml" },
   },
   robots: {
     index: true,
@@ -90,9 +92,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${lexend.variable} ${sourceSans.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-white text-slate-900">
+        <a href="#main" className="skip-link">Skip to content</a>
         <StructuredData />
+        <AnnouncementBar />
         <Header />
-        <main className="flex-1">{children}</main>
+        <main id="main" tabIndex={-1} className="flex-1">{children}</main>
         <Footer />
         <CookieConsent />
       </body>

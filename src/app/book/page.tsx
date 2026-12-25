@@ -4,7 +4,7 @@ import CalendlyEmbed from "@/components/CalendlyEmbed";
 import Reveal from "@/components/Reveal";
 
 const description =
-  "Book a free compliance consultation with Twinkle and Blink Services. We'll map your obligations across CAC, FIRS, NSITF, PENCOM, ITF, and SCUML and give you a clear plan.";
+  "Book a free compliance consultation with Twinkle and Blink Services. We'll map your obligations across CAC, tax, NSITF, PENCOM, ITF, and SCUML and give you a clear plan.";
 
 export const metadata: Metadata = {
   title: "Book a Consultation",

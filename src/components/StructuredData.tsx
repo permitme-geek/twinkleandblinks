@@ -46,7 +46,8 @@ export default function StructuredData() {
       "PENCOM pension compliance",
       "Industrial Training Fund (ITF) compliance",
       "SCUML registration",
-      "FIRS tax compliance",
+      "Nigeria Revenue Service tax compliance",
+      "Nigeria Data Protection Act compliance",
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -65,7 +66,6 @@ export default function StructuredData() {
   return (
     <script
       type="application/ld+json"
-      // eslint-disable-next-line react/no-danger
       dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
     />
   );

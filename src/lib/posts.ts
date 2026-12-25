@@ -223,7 +223,7 @@ export const POSTS: Post[] = [
   },
   {
     slug: "metadata-hygiene-ndpr-ndpa-data-governance-blind-spot",
-    title: "Metadata Hygiene: The NDPR/NDPA Blind Spot in Your Data Governance Programme",
+    title: "Metadata Hygiene: The NDPA Blind Spot in Your Data Governance Programme",
     description:
       "Most data governance programmes map databases and CRM records as personal data — and overlook that ordinary shared photos and documents carry personal data too, via their metadata.",
     date: "2026-09-08",
@@ -232,14 +232,14 @@ export const POSTS: Post[] = [
     body: [
       {
         type: "p",
-        text: "If you've mapped your data governance programme against the NDPR and the NDPA, you've likely inventoried your customer database, your CRM, and your internal HR records as the places personal data lives. Fewer programmes extend that same discipline to the photos, scanned documents, and PDFs the business shares every day — even though those files routinely carry personal data of their own, embedded as metadata.",
+        text: "If you've mapped your data governance programme against the Nigeria Data Protection Act (NDPA), you've likely inventoried your customer database, your CRM, and your internal HR records as the places personal data lives. Fewer programmes extend that same discipline to the photos, scanned documents, and PDFs the business shares every day — even though those files routinely carry personal data of their own, embedded as metadata.",
       },
       { type: "h2", text: "The obligation most programmes miss" },
       {
         type: "p",
         text: "A product photo, a signed contract scan, or a marketing PDF looks like ordinary business content. But its metadata can contain GPS coordinates, device identifiers, and the real name of whoever created it — all of which qualifies as personal data under the same framework that governs your customer records. A governance programme that only maps structured databases has a blind spot exactly here.",
       },
-      { type: "h2", text: "Why this is a real NDPR/NDPA exposure" },
+      { type: "h2", text: "Why this is a real NDPA exposure" },
       {
         type: "ul",
         items: [
@@ -250,7 +250,7 @@ export const POSTS: Post[] = [
       },
       {
         type: "callout",
-        text: "As the NDPR/NDPA guide on this site notes, data protection is where good data governance pays off directly — and the reverse is also true. If your governance programme hasn't mapped file metadata, that gap won't show up until an external party (or a regulator) finds it for you.",
+        text: "As the NDPA guide on this site notes, data protection is where good data governance pays off directly — and the reverse is also true. If your governance programme hasn't mapped file metadata, that gap won't show up until an external party (or a regulator) finds it for you.",
       },
       { type: "h2", text: "A practical fix" },
       {
@@ -339,7 +339,7 @@ export const POSTS: Post[] = [
         items: [
           "Confirm your vendor registration category and that it matches the services you actually provide.",
           "Keep technical and financial capability documentation current — this is what gets checked first during prequalification.",
-          "Track renewal windows separately from your other certificates; NUPRC's cycle does not align with CAC or FIRS deadlines.",
+          "Track renewal windows separately from your other certificates; NUPRC's cycle does not align with CAC or tax deadlines.",
         ],
       },
       { type: "h2", text: "BPP: procurement compliance" },
@@ -362,7 +362,7 @@ export const POSTS: Post[] = [
       },
       {
         type: "callout",
-        text: "The failure pattern is almost always the same: each obligation is individually manageable, but tracked in isolation across different people or spreadsheets, something slips. A single consolidated compliance calendar covering all three — plus the underlying CAC, FIRS, NSITF, PENCOM, and ITF layer — is the only reliable way to stay bid-ready year-round.",
+        text: "The failure pattern is almost always the same: each obligation is individually manageable, but tracked in isolation across different people or spreadsheets, something slips. A single consolidated compliance calendar covering all three — plus the underlying CAC, tax, NSITF, PENCOM, and ITF layer — is the only reliable way to stay bid-ready year-round.",
       },
       { type: "h2", text: "Building a calendar that actually works" },
       {
@@ -395,7 +395,7 @@ export const POSTS: Post[] = [
         type: "ul",
         items: [
           "Your Nigerian SCUML or CBN-aligned AML/CFT programme does not satisfy another country's financial intelligence unit — each has its own registration and reporting regime.",
-          "NDPR/NDPA compliance in Nigeria does not equal compliance with Ghana's Data Protection Act, Kenya's Data Protection Act, or any other jurisdiction's framework — the obligations, the regulator, and the penalties all differ.",
+          "NDPA compliance in Nigeria does not equal compliance with Ghana's Data Protection Act, Kenya's Data Protection Act, or any other jurisdiction's framework — the obligations, the regulator, and the penalties all differ.",
           "Corporate registration and annual filing obligations are entirely separate systems — a CAC-equivalent registration is required in each new jurisdiction, on its own timeline.",
           "Local content and procurement rules, where relevant, are jurisdiction-specific and are not satisfied by Nigerian equivalents.",
         ],
@@ -409,7 +409,7 @@ export const POSTS: Post[] = [
       {
         type: "ol",
         items: [
-          "Map the new jurisdiction's regulatory landscape before you operate there, not after — the equivalents of your CAC, FIRS, AML regulator, and data protection authority.",
+          "Map the new jurisdiction's regulatory landscape before you operate there, not after — the equivalents of your CAC, tax authority, AML regulator, and data protection authority.",
           "Budget for local registration and local advisory support; assume nothing is a one-time cost that transfers from Nigeria.",
           "Keep a single, consolidated view of obligations across every jurisdiction you operate in, rather than a separate, disconnected process per country.",
           "Bring the discipline that worked at home — a real compliance calendar, not an ad hoc response to problems as they surface.",
@@ -443,7 +443,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "What is an annual return?" },
       {
         type: "p",
-        text: "An annual return is a yearly filing every company and registered business is required to submit to the Corporate Affairs Commission (CAC). It is not a tax return — it does not go to FIRS — and it is not about how much you earned. It is a statutory confirmation that your entity still exists, is operating, and that its records (directors, members, registered address) are up to date.",
+        text: "An annual return is a yearly filing every company and registered business is required to submit to the Corporate Affairs Commission (CAC). It is not a tax return — it does not go to the Nigeria Revenue Service (formerly FIRS) — and it is not about how much you earned. It is a statutory confirmation that your entity still exists, is operating, and that its records (directors, members, registered address) are up to date.",
       },
       { type: "h2", text: "Who has to file?" },
       {
@@ -483,9 +483,9 @@ export const POSTS: Post[] = [
   },
   {
     slug: "data-protection-compliance-ndpr-ndpa-nigeria",
-    title: "Data Protection Compliance in Nigeria: NDPR, the NDPA, and What Your Business Must Do",
+    title: "Data Protection Compliance in Nigeria: The NDPA, the GAID, and What Your Business Must Do",
     description:
-      "A practical guide to Nigerian data protection compliance — the NDPR, the Nigeria Data Protection Act, the NDPC, and the obligations every business handling personal data must meet.",
+      "A practical guide to Nigerian data protection compliance — the Nigeria Data Protection Act, the GAID, the NDPC, and the obligations every business handling personal data must meet.",
     date: "2026-07-17",
     category: "Data Governance",
     readMinutes: 7,
@@ -494,10 +494,10 @@ export const POSTS: Post[] = [
         type: "p",
         text: "If your business collects names, phone numbers, emails, bank details, or any personal information about Nigerians — and almost every business does — you have data protection obligations. Many owners assume this only applies to big tech companies. It does not. Nigeria's data protection regime now has real teeth, and the businesses most exposed are the ones that have never thought about it.",
       },
-      { type: "h2", text: "The framework: NDPR, the NDPA, and the NDPC" },
+      { type: "h2", text: "The framework: the NDPA, the GAID, and the NDPC" },
       {
         type: "p",
-        text: "Nigeria's data protection landscape rests on two pillars: the Nigeria Data Protection Regulation (NDPR), which set the original standards, and the Nigeria Data Protection Act (NDPA), which elevated data protection into primary law and established the Nigeria Data Protection Commission (NDPC) as the regulator. Together they define how organisations must collect, store, use, and protect personal data.",
+        text: "The Nigeria Data Protection Act 2023 (NDPA) is the primary law, and the Nigeria Data Protection Commission (NDPC) is the regulator. The Commission's General Application and Implementation Directive (GAID) 2025, in force since 19 September 2025, sets out how the Act applies in practice and replaces the earlier Nigeria Data Protection Regulation (NDPR). If your policies still cite the NDPR, review them against the Act and the GAID.",
       },
       { type: "h2", text: "Who must comply?" },
       {
@@ -737,7 +737,7 @@ export const POSTS: Post[] = [
         type: "ul",
         items: [
           "CAC incorporation documents and current status report",
-          "Tax Clearance Certificate and evidence of FIRS tax compliance",
+          "Tax Clearance Certificate and evidence of tax compliance with the Nigeria Revenue Service (formerly FIRS)",
           "PENCOM Pension Compliance Certificate",
           "NSITF compliance evidence",
           "ITF Compliance Certificate",

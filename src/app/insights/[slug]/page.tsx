@@ -6,6 +6,8 @@ import PostBody from "@/components/PostBody";
 import { getAllPosts, getPost } from "@/lib/posts";
 import { SITE_URL, SITE_NAME, ORGANIZATION } from "@/lib/site";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
 }
@@ -71,7 +73,6 @@ export default async function PostPage({
     <div>
       <script
         type="application/ld+json"
-        // eslint-disable-next-line react/no-danger
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }}
       />
 
