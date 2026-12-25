@@ -17,7 +17,7 @@ const TIERS = [
     name: "Compliance Gap Assessment",
     description: "For newly registered entities navigating their first compliance cycle.",
     features: [
-      "Regulatory obligations mapping (CAC, FIRS, sector-specific)",
+      "Regulatory obligations mapping (CAC, tax, sector-specific)",
       "Metadata & data flow review",
       "Findings report with prioritised remediation plan",
     ],

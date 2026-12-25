@@ -27,10 +27,11 @@ const REGULATORY_BODIES = [
   { abbr: "PENCOM", name: "National Pension Commission", desc: "Pension scheme registration and compliance" },
   { abbr: "ITF", name: "Industrial Training Fund", desc: "Training contribution compliance" },
   { abbr: "SCUML", name: "Special Control Unit Against Money Laundering", desc: "AML registration for designated non-financial businesses" },
-  { abbr: "FIRS", name: "Federal Inland Revenue Service", desc: "Tax compliance and reporting" },
+  { abbr: "NRS", name: "Nigeria Revenue Service (formerly FIRS)", desc: "Tax compliance and reporting" },
   { abbr: "CBN", name: "Central Bank of Nigeria", desc: "Financial sector regulatory guidelines" },
   { abbr: "SEC", name: "Securities and Exchange Commission", desc: "Capital markets reporting" },
-  { abbr: "NUPRC/DPR", name: "Nigerian Upstream Petroleum Regulatory Commission", desc: "Oil and gas vendor requirements" },
+  { abbr: "NUPRC", name: "Nigerian Upstream Petroleum Regulatory Commission", desc: "Upstream oil and gas requirements" },
+  { abbr: "NMDPRA", name: "Nigerian Midstream and Downstream Petroleum Regulatory Authority", desc: "Midstream and downstream permits and licensing" },
 ];
 
 const SERVICES = [
@@ -47,9 +48,9 @@ const SERVICES = [
   {
     title: "Data Governance",
     Icon: GovernanceIcon,
-    body: "We design and implement data governance frameworks that align with both Nigerian regulatory requirements (NDPR, CBN guidelines, SEC rules) and international standards (GDPR, ISO 27001). This includes policy development, data stewardship models, governance committee design, and staff training — helping organisations build the internal capability to sustain compliance beyond the engagement.",
+    body: "We design and implement data governance frameworks that align with both Nigerian regulatory requirements (the Nigeria Data Protection Act, CBN guidelines, SEC rules) and international standards (GDPR, ISO 27001). This includes policy development, data stewardship models, governance committee design, and staff training — helping organisations build the internal capability to sustain compliance beyond the engagement.",
     deliverables: [
-      "Written data governance policy mapped to NDPR, CBN, SEC, GDPR, and ISO 27001",
+      "Written data governance policy mapped to NDPA, CBN, SEC, GDPR, and ISO 27001",
       "Governance committee charter and data steward role definitions",
       "Staff training sessions and an internal compliance playbook",
     ],
@@ -67,10 +68,10 @@ const SERVICES = [
   {
     title: "Regulatory Compliance Consulting",
     Icon: RegulatoryIcon,
-    body: "From CAC post-registration compliance obligations to NUPRC/DPR vendor requirements, FIRS tax compliance, and SEC reporting — we help Lagos and Nigeria-based businesses understand what they owe to regulators and build the systems to deliver it consistently. We also support compliance with the Bureau of Public Procurement (BPP) for businesses bidding on government contracts, NSITF employee compensation registration, PENCOM pension scheme compliance, ITF training contributions, and SCUML registration for designated non-financial businesses handling AML obligations. Particular focus is placed on newly registered entities and SMEs navigating their first compliance cycle, and government contractors managing multi-agency reporting obligations.",
+    body: "From CAC post-registration compliance obligations to NUPRC and NMDPRA requirements, Nigeria Revenue Service tax compliance, and SEC reporting — we help Lagos and Nigeria-based businesses understand what they owe to regulators and build the systems to deliver it consistently. We also support compliance with the Bureau of Public Procurement (BPP) for businesses bidding on government contracts, NSITF employee compensation registration, PENCOM pension scheme compliance, ITF training contributions, and SCUML registration for designated non-financial businesses handling AML obligations. Particular focus is placed on newly registered entities and SMEs navigating their first compliance cycle, and government contractors managing multi-agency reporting obligations.",
     deliverables: [
       "Regulatory obligations map specific to your sector and entity type",
-      "Compliance calendar covering CAC, FIRS, NUPRC/DPR, BPP, NSITF, PENCOM, ITF, SCUML, and SEC deadlines",
+      "Compliance calendar covering CAC, tax, NUPRC, NMDPRA, BPP, NSITF, PENCOM, ITF, SCUML, and SEC deadlines",
       "BPP procurement compliance and bid documentation support for government contracts",
       "NSITF, PENCOM, and ITF registration and ongoing contribution compliance",
       "SCUML registration support for designated non-financial businesses",

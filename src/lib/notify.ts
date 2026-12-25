@@ -66,7 +66,7 @@ export async function sendLeadMagnet(to: string, name: string, title: string, ur
         `Thanks for your interest. Here is your copy of the ${title}:`,
         url,
         "",
-        "It covers the first-year obligations across CAC, FIRS, NSITF, PENCOM, ITF, and SCUML.",
+        "It covers the first-year obligations across CAC, tax, NSITF, PENCOM, ITF, and SCUML.",
         "",
         "If you'd like us to map your specific obligations, book a free consultation at",
         "https://twinkleandblinks.com/book",

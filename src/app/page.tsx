@@ -24,7 +24,7 @@ const SERVICES = [
   },
   {
     title: "Data Governance",
-    body: "Frameworks aligned to NDPR, CBN guidelines, and SEC rules, plus GDPR and ISO 27001 — policy, stewardship, and staff training included.",
+    body: "Frameworks aligned to the NDPA, CBN guidelines, and SEC rules, plus GDPR and ISO 27001 — policy, stewardship, and staff training included.",
     Icon: GovernanceIcon,
   },
   {
@@ -34,7 +34,7 @@ const SERVICES = [
   },
   {
     title: "Regulatory Compliance Consulting",
-    body: "From CAC post-registration to NUPRC/DPR, FIRS, and SEC reporting — what you owe regulators, and the systems to deliver it.",
+    body: "From CAC post-registration to NUPRC, NMDPRA, tax, and SEC reporting — what you owe regulators, and the systems to deliver it.",
     Icon: RegulatoryIcon,
   },
   {
@@ -46,8 +46,8 @@ const SERVICES = [
 
 const AUDIENCES = [
   {
-    title: "Oil & Gas and Government Contractors",
-    body: "Newly registered vendors and operators managing NUPRC/DPR requirements and multi-agency procurement reporting alongside NIMASA and the Ministry of Finance.",
+    title: "Oil & Gas Operators and Vendors",
+    body: "Newly registered vendors and operators managing NUPRC and NMDPRA requirements, local content, and the certificates every tender asks for.",
     Icon: OilGasIcon,
   },
   {
@@ -198,7 +198,7 @@ export default function Home() {
                 </h2>
                 <p className="mt-3 text-slate-600">
                   Just registered a company in Nigeria? Get a first-year checklist across
-                  CAC, FIRS, NSITF, PENCOM, ITF, and SCUML — free, straight to your inbox.
+                  CAC, tax, NSITF, PENCOM, ITF, and SCUML — free, straight to your inbox.
                 </p>
               </div>
               <Link

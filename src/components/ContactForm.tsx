@@ -22,6 +22,7 @@ export default function ContactForm() {
       name: (form.elements.namedItem("name") as HTMLInputElement).value,
       email: (form.elements.namedItem("email") as HTMLInputElement).value,
       company: (form.elements.namedItem("company") as HTMLInputElement).value,
+      website: (form.elements.namedItem("website") as HTMLInputElement).value,
       message: (form.elements.namedItem("message") as HTMLTextAreaElement).value,
     };
 
@@ -59,6 +60,12 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+      <div aria-hidden="true" className="absolute -left-[9999px]">
+        <label>
+          Leave this field empty
+          <input name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       <div>
         <label htmlFor="name" className="block text-sm font-medium text-slate-700">
           Name <span aria-hidden="true" className="text-brand-red">*</span>
@@ -66,7 +73,7 @@ export default function ContactForm() {
         <input
           id="name"
           name="name"
-          autoComplete="name"
+          autoComplete="name" maxLength={100}
           required
           className={inputClass}
         />
@@ -79,7 +86,7 @@ export default function ContactForm() {
           id="email"
           name="email"
           type="email"
-          autoComplete="email"
+          autoComplete="email" maxLength={254}
           required
           className={inputClass}
         />
@@ -91,7 +98,7 @@ export default function ContactForm() {
         <input
           id="company"
           name="company"
-          autoComplete="organization"
+          autoComplete="organization" maxLength={150}
           className={inputClass}
         />
       </div>
@@ -103,6 +110,7 @@ export default function ContactForm() {
           id="message"
           name="message"
           rows={4}
+          maxLength={4000}
           className={`${inputClass} min-h-auto`}
         />
       </div>

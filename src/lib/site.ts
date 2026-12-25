@@ -5,7 +5,7 @@ export const CALENDLY_URL =
   process.env.NEXT_PUBLIC_CALENDLY_URL || "https://calendly.com/lawal-bakare/30min";
 
 export const SITE_DESCRIPTION =
-  "Lagos-based compliance consulting firm helping SMEs and government contractors across Nigeria with CAC, BPP, NSITF, PENCOM, ITF, SCUML, FIRS, and CBN compliance, plus data governance and AML/CFT advisory. Practitioner-led, Europe-anchored.";
+  "Lagos-based compliance consulting firm helping SMEs and government contractors across Nigeria with CAC, BPP, NSITF, PENCOM, ITF, SCUML, tax (NRS, formerly FIRS), and CBN compliance, plus data governance and AML/CFT advisory. Practitioner-led, Europe-anchored.";
 
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-WEY6TR2YG7";
 

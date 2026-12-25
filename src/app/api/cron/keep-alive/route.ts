@@ -2,7 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase";
 
 // Lightweight scheduled ping to keep the free-tier Supabase project from pausing.
-// Triggered by Vercel Cron (see vercel.json). Read-only.
+// The daily GitHub Actions workflow pings Supabase directly; this route is an
+// optional equivalent for a hosted cron. Read-only.
 export async function GET(request: NextRequest) {
   // If a CRON_SECRET is configured, only allow Vercel Cron (which sends it).
   const secret = process.env.CRON_SECRET;
@@ -22,7 +23,7 @@ export async function GET(request: NextRequest) {
 
     if (error) {
       console.error("Keep-alive query error:", error.message);
-      return NextResponse.json({ ok: false, error: error.message }, { status: 500 });
+      return NextResponse.json({ ok: false }, { status: 500 });
     }
 
     return NextResponse.json({ ok: true, pinged: new Date().toISOString() });

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import CookieSettingsButton from "@/components/CookieSettingsButton";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -10,11 +11,11 @@ export default function Footer() {
           <div>
             <div className="inline-block rounded-md bg-white px-3 py-2">
               <Image
-                src="/logo.png"
+                src="/logo-transparent.png"
                 alt="Twinkle and Blink Services"
-                width={180}
-                height={40}
-                className="h-7 w-auto"
+                width={900}
+                height={218}
+                className="h-9 w-auto"
               />
             </div>
             <p className="mt-4 text-sm text-slate-300">
@@ -34,6 +35,7 @@ export default function Footer() {
               <li><Link href="/insights" className="transition-colors hover:text-white">Insights</Link></li>
               <li><Link href="/pricing" className="transition-colors hover:text-white">Pricing</Link></li>
               <li><Link href="/contact" className="transition-colors hover:text-white">Contact</Link></li>
+              <li><Link href="/compliance-check" className="transition-colors hover:text-white">Compliance Check</Link></li>
             </ul>
           </div>
 
@@ -74,6 +76,11 @@ export default function Footer() {
             © {year} Twinkle and Blink Services. Practitioner-led data governance,
             regulatory compliance, and AML/CFT advisory.
           </p>
+          <div className="mt-3 flex flex-wrap gap-4 text-xs text-slate-400">
+            <Link href="/privacy" className="hover:text-white">Privacy notice</Link>
+            <CookieSettingsButton className="hover:text-white" />
+            <a href="/feed.xml" className="hover:text-white">RSS</a>
+          </div>
         </div>
       </div>
     </footer>

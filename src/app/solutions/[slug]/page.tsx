@@ -5,6 +5,8 @@ import Reveal from "@/components/Reveal";
 import { getAllSectors, getSector } from "@/lib/sectors";
 import { SITE_NAME } from "@/lib/site";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return getAllSectors().map((s) => ({ slug: s.slug }));
 }
