@@ -3,7 +3,7 @@
 export const LIMITS = { name: 100, email: 254, company: 150, message: 4000 } as const;
 
 // Hidden form field that people never see; automated form fillers tend to complete it.
-export const HONEYPOT_FIELD = "website";
+export const HONEYPOT_FIELD = "tb_check";  // deliberately meaningless, so autofill ignores it
 
 export type Lead = {
   name: string;

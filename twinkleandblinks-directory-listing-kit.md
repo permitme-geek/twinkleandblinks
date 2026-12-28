@@ -18,7 +18,7 @@ Category:        Business Consultant / Compliance Consultant / Regulatory Consul
 
 ```
 Boutique data governance, regulatory compliance, and AML/CFT advisory firm in Lagos,
-Nigeria. Practitioner-led support for CAC, BPP, NSITF, PENCOM, ITF, SCUML, and FIRS
+Nigeria. Practitioner-led support for CAC, BPP, NSITF, PENCOM, ITF, SCUML, and tax (NRS)
 compliance — serving SMEs, government contractors, and financial institutions.
 ```
 
@@ -29,7 +29,7 @@ Twinkle and Blink Services is a boutique intelligence and compliance consulting 
 based in Lekki Phase 1, Lagos, serving SMEs, government contractors, and financial
 institutions across Nigeria. We help businesses meet their regulatory obligations —
 CAC filings, BPP procurement compliance, NSITF, PENCOM and ITF registration, SCUML
-registration, FIRS tax compliance, and CBN/SEC requirements — alongside data
+registration, Nigeria Revenue Service tax compliance, and CBN/SEC requirements — alongside data
 governance and AML/CFT advisory. Practitioner-led and Europe-anchored, we give every
 client senior attention: you engage principals, not junior associates.
 ```

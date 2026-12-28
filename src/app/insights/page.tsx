@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { getAllPosts } from "@/lib/posts";
@@ -6,12 +7,7 @@ import { getAllPosts } from "@/lib/posts";
 const description =
   "Practical compliance insights for Nigerian businesses — CAC, SCUML, NSITF, PENCOM, ITF, BPP, AML/CFT, and data governance guidance from practitioner-led advisers.";
 
-export const metadata: Metadata = {
-  title: "Insights",
-  description,
-  alternates: { canonical: "/insights" },
-  openGraph: { url: "/insights", title: "Insights | Twinkle and Blink Services", description },
-};
+export const metadata: Metadata = pageMetadata("/insights", "Insights", description);
 
 function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString("en-GB", {
@@ -59,7 +55,7 @@ export default function InsightsPage() {
                   {post.title}
                 </h2>
                 <p className="mt-3 flex-1 text-sm text-slate-600">{post.description}</p>
-                <p className="mt-5 text-xs text-slate-400">
+                <p className="mt-5 text-xs text-slate-500">
                   {formatDate(post.date)} · {post.readMinutes} min read
                 </p>
               </Link>

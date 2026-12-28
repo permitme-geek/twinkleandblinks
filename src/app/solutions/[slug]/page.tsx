@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Reveal from "@/components/Reveal";
 import { getAllSectors, getSector } from "@/lib/sectors";
-import { SITE_NAME } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -20,15 +20,8 @@ export async function generateMetadata({
   const sector = getSector(slug);
   if (!sector) return {};
   return {
-    title: sector.metaTitle,
-    description: sector.description,
+    ...pageMetadata(`/solutions/${sector.slug}`, sector.metaTitle, sector.description),
     keywords: sector.keywords,
-    alternates: { canonical: `/solutions/${sector.slug}` },
-    openGraph: {
-      url: `/solutions/${sector.slug}`,
-      title: `${sector.metaTitle} | ${SITE_NAME}`,
-      description: sector.description,
-    },
   };
 }
 

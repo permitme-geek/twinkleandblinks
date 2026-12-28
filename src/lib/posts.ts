@@ -67,7 +67,7 @@ export const POSTS: Post[] = [
       },
       {
         type: "p",
-        text: "A new portal can expose old gaps: outdated company records, expired documents and logins held by one person who is on leave. With the year-end break falling just before go-live, complete these steps in December.",
+        text: "A new portal can expose old gaps: outdated company records, expired documents and logins held by one person who is on leave. With the year-end break falling just before go-live, complete these steps before go-live.",
       },
       {
         type: "ol",
@@ -286,7 +286,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "2. Coverage across the agencies that actually apply to you" },
       {
         type: "p",
-        text: "Many firms specialise narrowly — tax alone, or CAC filings alone — and refer everything else out. That fragments your compliance picture across multiple vendors who don't talk to each other. Ask whether the firm can genuinely cover the full stack relevant to your business: CAC, FIRS, NSITF, PENCOM, ITF, SCUML, and sector regulators like the CBN or NUPRC where relevant. One coordinated view is worth more than five disconnected ones.",
+        text: "Many firms specialise narrowly — tax alone, or CAC filings alone — and refer everything else out. That fragments your compliance picture across multiple vendors who don't talk to each other. Ask whether the firm can genuinely cover the full stack relevant to your business: CAC, tax, NSITF, PENCOM, ITF, SCUML, and sector regulators like the CBN or NUPRC where relevant. One coordinated view is worth more than five disconnected ones.",
       },
       { type: "h2", text: "3. Who you actually work with" },
       {
@@ -653,7 +653,7 @@ export const POSTS: Post[] = [
     body: [
       {
         type: "p",
-        text: "You have incorporated with the CAC, sorted your TIN, and maybe registered for VAT. From the outside, you look compliant. But the moment you hire staff, three more obligations quietly switch on — NSITF, PENCOM, and ITF — and they are the ones that most often surface as a nasty surprise when you bid for a contract or face a review. Here is what each one is, who it applies to, and what it actually requires.",
+        text: "You have incorporated with the CAC, sorted your Tax ID, and maybe registered for VAT. From the outside, you look compliant. But the moment you hire staff, three more obligations quietly switch on — NSITF, PENCOM, and ITF — and they are the ones that most often surface as a nasty surprise when you bid for a contract or face a review. Here is what each one is, who it applies to, and what it actually requires.",
       },
       { type: "h2", text: "NSITF — Employees' Compensation Scheme" },
       {

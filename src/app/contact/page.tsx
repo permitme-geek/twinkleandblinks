@@ -1,16 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import ContactForm from "@/components/ContactForm";
 import Reveal from "@/components/Reveal";
 
 const description =
   "Talk to Twinkle and Blink Services about your data governance and compliance needs. Call +234 806 313 3133, email info@twinkleandblinks.com, or visit our Lagos office in Lekki Phase 1.";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description,
-  alternates: { canonical: "/contact" },
-  openGraph: { url: "/contact", title: "Contact | Twinkle and Blink Services", description },
-};
+export const metadata: Metadata = pageMetadata("/contact", "Contact", description);
 
 export default function ContactPage() {
   return (

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import CalendlyEmbed from "@/components/CalendlyEmbed";
 import Reveal from "@/components/Reveal";
@@ -6,12 +7,7 @@ import Reveal from "@/components/Reveal";
 const description =
   "Book a free compliance consultation with Twinkle and Blink Services. We'll map your obligations across CAC, tax, NSITF, PENCOM, ITF, and SCUML and give you a clear plan.";
 
-export const metadata: Metadata = {
-  title: "Book a Consultation",
-  description,
-  alternates: { canonical: "/book" },
-  openGraph: { url: "/book", title: "Book a Consultation | Twinkle and Blink Services", description },
-};
+export const metadata: Metadata = pageMetadata("/book", "Book a Consultation", description);
 
 export default function BookPage() {
   return (

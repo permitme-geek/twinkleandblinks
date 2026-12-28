@@ -22,7 +22,7 @@ export default function ContactForm() {
       name: (form.elements.namedItem("name") as HTMLInputElement).value,
       email: (form.elements.namedItem("email") as HTMLInputElement).value,
       company: (form.elements.namedItem("company") as HTMLInputElement).value,
-      website: (form.elements.namedItem("website") as HTMLInputElement).value,
+      tb_check: (form.elements.namedItem("tb_check") as HTMLInputElement).value,
       message: (form.elements.namedItem("message") as HTMLTextAreaElement).value,
     };
 
@@ -63,7 +63,7 @@ export default function ContactForm() {
       <div aria-hidden="true" className="absolute -left-[9999px]">
         <label>
           Leave this field empty
-          <input name="website" tabIndex={-1} autoComplete="off" />
+          <input name="tb_check" tabIndex={-1} autoComplete="off" />
         </label>
       </div>
       <div>

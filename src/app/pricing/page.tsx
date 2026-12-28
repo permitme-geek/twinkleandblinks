@@ -1,16 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 
 const description =
   "Engagement models scoped to where you are in your compliance journey — Compliance Gap Assessment, Advisory Retainer, and Enterprise Programme, with direct access to principals, not junior associates.";
 
-export const metadata: Metadata = {
-  title: "Pricing",
-  description,
-  alternates: { canonical: "/pricing" },
-  openGraph: { url: "/pricing", title: "Pricing | Twinkle and Blink Services", description },
-};
+export const metadata: Metadata = pageMetadata("/pricing", "Pricing", description);
 
 const TIERS = [
   {
