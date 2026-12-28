@@ -1,15 +1,11 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import ComplianceCheck from "@/components/ComplianceCheck";
 
 const description =
   "Free two-minute check: see which Nigerian compliance obligations are likely to apply to your business, from CAC and tax to PENCOM, ITF, SCUML and data protection.";
 
-export const metadata: Metadata = {
-  title: "Free Compliance Check",
-  description,
-  alternates: { canonical: "/compliance-check" },
-  openGraph: { url: "/compliance-check", title: "Free Compliance Check | Twinkle and Blink Services", description },
-};
+export const metadata: Metadata = pageMetadata("/compliance-check", "Free Compliance Check", description);
 
 export default function ComplianceCheckPage() {
   return (

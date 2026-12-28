@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import Faq from "@/components/Faq";
@@ -13,12 +14,7 @@ import {
 const description =
   "Five core service lines for SMEs and government contractors in Lagos and across Nigeria: Metadata Intelligence, Data Governance, AML/CFT Compliance (incl. SCUML), and Regulatory Compliance Consulting covering CAC, BPP, NSITF, PENCOM, and ITF.";
 
-export const metadata: Metadata = {
-  title: "Services",
-  description,
-  alternates: { canonical: "/services" },
-  openGraph: { url: "/services", title: "Services | Twinkle and Blink Services", description },
-};
+export const metadata: Metadata = pageMetadata("/services", "Services", description);
 
 const REGULATORY_BODIES = [
   { abbr: "CAC", name: "Corporate Affairs Commission", desc: "Post-registration compliance and corporate filings" },
@@ -83,7 +79,7 @@ const SERVICES = [
     Icon: ForensicsIcon,
     body: "We support organisations in investigating data breaches, fraud incidents, and insider threats — providing forensic-grade analysis of digital evidence that can withstand regulatory and legal scrutiny. This service is increasingly critical in Nigeria's financial and energy sectors where cyber-enabled fraud is rising.",
     deliverables: [
-      "Forensic investigation report admissible to regulators and courts",
+      "Forensic investigation report prepared to evidential standards for regulators and counsel",
       "Chain-of-custody documentation for all digital evidence",
       "Incident root-cause analysis and remediation recommendations",
     ],
@@ -119,7 +115,7 @@ export default function ServicesPage() {
                   </div>
                 </div>
                 <div className="mt-5 border-t border-surface-border pt-5">
-                  <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
                     What you get
                   </p>
                   <ul className="mt-3 space-y-2 text-sm text-slate-600">

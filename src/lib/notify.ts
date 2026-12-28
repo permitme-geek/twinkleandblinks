@@ -42,12 +42,12 @@ export async function notifyNewLead(lead: NewLead) {
   }
 }
 
-export async function sendLeadMagnet(to: string, name: string, title: string, url: string) {
+export async function sendLeadMagnet(to: string, name: string, title: string, url: string): Promise<boolean> {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.LEADS_FROM_EMAIL || "onboarding@resend.dev";
   if (!apiKey) {
     console.warn("Resend not configured; skipping lead-magnet delivery email.");
-    return;
+    return false;
   }
 
   const res = await fetch("https://api.resend.com/emails", {
@@ -66,7 +66,8 @@ export async function sendLeadMagnet(to: string, name: string, title: string, ur
         `Thanks for your interest. Here is your copy of the ${title}:`,
         url,
         "",
-        "It covers the first-year obligations across CAC, tax, NSITF, PENCOM, ITF, and SCUML.",
+        "It covers first-year obligations across CAC, tax and PAYE, NSITF, PENCOM, ITF, SCUML",
+        "and data protection.",
         "",
         "If you'd like us to map your specific obligations, book a free consultation at",
         "https://twinkleandblinks.com/book",
@@ -81,4 +82,5 @@ export async function sendLeadMagnet(to: string, name: string, title: string, ur
     const body = await res.text().catch(() => "");
     console.error("Resend lead-magnet delivery failed:", res.status, body);
   }
+  return res.ok;
 }

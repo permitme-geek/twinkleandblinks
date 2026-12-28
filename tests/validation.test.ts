@@ -24,7 +24,7 @@ test("strips line breaks from single-line fields", () => {
 });
 
 test("flags the honeypot as spam", () => {
-  assert.deepEqual(parseLead({ ...good, website: "http://spam" }), { ok: false, spam: true });
+  assert.deepEqual(parseLead({ ...good, tb_check: "x" }), { ok: false, spam: true });
 });
 
 test("never greets with a link", () => {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { getAllSectors } from "@/lib/sectors";
@@ -6,12 +7,7 @@ import { getAllSectors } from "@/lib/sectors";
 const description =
   "Industry-specific compliance solutions from Twinkle and Blink Services — tailored support for fintechs, oil & gas operators and contractors, and SMEs across Nigeria.";
 
-export const metadata: Metadata = {
-  title: "Solutions by Industry",
-  description,
-  alternates: { canonical: "/solutions" },
-  openGraph: { url: "/solutions", title: "Solutions by Industry | Twinkle and Blink Services", description },
-};
+export const metadata: Metadata = pageMetadata("/solutions", "Solutions by Industry", description);
 
 export default function SolutionsPage() {
   const sectors = getAllSectors();

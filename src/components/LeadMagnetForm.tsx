@@ -12,6 +12,7 @@ export default function LeadMagnetForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const [downloadUrl, setDownloadUrl] = useState("");
+  const [emailed, setEmailed] = useState(false);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -23,7 +24,7 @@ export default function LeadMagnetForm() {
       name: (form.elements.namedItem("name") as HTMLInputElement).value,
       email: (form.elements.namedItem("email") as HTMLInputElement).value,
       company: (form.elements.namedItem("company") as HTMLInputElement).value,
-      website: (form.elements.namedItem("website") as HTMLInputElement).value,
+      tb_check: (form.elements.namedItem("tb_check") as HTMLInputElement).value,
     };
 
     try {
@@ -38,6 +39,7 @@ export default function LeadMagnetForm() {
       }
       const b = await res.json();
       setDownloadUrl(b.url || "/downloads/sme-compliance-starter-kit.pdf");
+      setEmailed(b.emailed === true);
       setStatus("success");
       trackEvent("generate_lead", { method: "lead_magnet" });
       trackEvent("file_download", { file_name: "sme-compliance-starter-kit" });
@@ -53,7 +55,7 @@ export default function LeadMagnetForm() {
       <div className="rounded-xl border border-green-200 bg-green-50 p-6" role="status">
         <p className="font-semibold text-green-800">Your kit is ready.</p>
         <p className="mt-1 text-sm text-green-700">
-          We&apos;ve also emailed you the link. Click below to download now.
+          {emailed ? "We've also emailed you the link. " : ""}Click below to download now.
         </p>
         <a
           href={downloadUrl}
@@ -72,7 +74,7 @@ export default function LeadMagnetForm() {
       <div aria-hidden="true" className="absolute -left-[9999px]">
         <label>
           Leave this field empty
-          <input name="website" tabIndex={-1} autoComplete="off" />
+          <input name="tb_check" tabIndex={-1} autoComplete="off" />
         </label>
       </div>
       <div>
@@ -105,8 +107,8 @@ export default function LeadMagnetForm() {
       >
         {status === "submitting" ? "Sending..." : "Send me the free kit"}
       </button>
-      <p className="text-xs text-slate-400">
-        We&apos;ll email you the PDF and occasional compliance updates. Unsubscribe anytime. See our{" "}
+      <p className="text-xs text-slate-500">
+        We&apos;ll use your details to send you the PDF and may follow up about it. See our{" "}
         <a href="/privacy" className="underline">privacy notice</a>.
       </p>
     </form>

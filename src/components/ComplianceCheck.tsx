@@ -11,7 +11,7 @@ const QUESTIONS: { key: Flag; label: string }[] = [
   { key: "turnover50m", label: "Annual turnover is ₦50 million or more" },
   { key: "personalData", label: "We collect personal data about customers or users" },
   { key: "governmentBids", label: "We bid, or plan to bid, for government contracts" },
-  { key: "designatedBusiness", label: "We are in real estate, consultancy, legal or accounting services, hospitality, or high-value goods" },
+  { key: "designatedBusiness", label: "We are in real estate, consultancy, accounting, hotels, supermarkets, car or high-value goods dealing, or company formation services" },
   { key: "financialServices", label: "We are a fintech or financial institution" },
   { key: "oilAndGas", label: "We operate in or supply the oil and gas sector" },
 ];

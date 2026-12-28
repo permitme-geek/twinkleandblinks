@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Reveal from "@/components/Reveal";
@@ -20,18 +21,8 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  return {
-    title: post.title,
-    description: post.description,
-    alternates: { canonical: `/insights/${post.slug}` },
-    openGraph: {
-      type: "article",
-      url: `/insights/${post.slug}`,
-      title: post.title,
-      description: post.description,
-      publishedTime: post.date,
-    },
-  };
+  const meta = pageMetadata(`/insights/${post.slug}`, post.title, post.description);
+  return { ...meta, openGraph: { ...meta.openGraph, type: "article", publishedTime: post.date } };
 }
 
 function formatDate(iso: string) {
@@ -91,7 +82,7 @@ export default async function PostPage({
             <h1 className="mt-3 text-4xl font-bold tracking-tight text-brand-navy-dark">
               {post.title}
             </h1>
-            <p className="mt-4 text-sm text-slate-400">
+            <p className="mt-4 text-sm text-slate-500">
               {formatDate(post.date)} · {post.readMinutes} min read
             </p>
           </Reveal>

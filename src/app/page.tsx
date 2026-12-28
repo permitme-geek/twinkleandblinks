@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import HeroIllustration from "@/components/HeroIllustration";
 import Reveal from "@/components/Reveal";
@@ -15,6 +16,10 @@ import {
   GovContractorIcon,
   GlobalEnterpriseIcon,
 } from "@/components/icons";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/", types: { "application/rss+xml": "/feed.xml" } },
+};
 
 const SERVICES = [
   {
@@ -62,7 +67,7 @@ const AUDIENCES = [
   },
   {
     title: "Government Contractors",
-    body: "Multi-agency reporting and procurement compliance for firms navigating NUPRC, NIMASA, and Ministry of Finance obligations simultaneously.",
+    body: "Multi-agency reporting and procurement compliance for firms managing procurement, tax, pension, and sector-regulator obligations at once.",
     Icon: GovContractorIcon,
   },
   {
@@ -73,10 +78,10 @@ const AUDIENCES = [
 ];
 
 const STATS = [
-  { value: "10x", label: "Faster audit preparation" },
-  { value: "24/7", label: "Continuous internal monitoring" },
   { value: "5", label: "Core service lines, one team" },
-  { value: "0", label: "Surprises at audit time" },
+  { value: "10+", label: "Years of leadership experience" },
+  { value: "3", label: "Industry focus areas" },
+  { value: "Free", label: "First consultation" },
 ];
 
 export default function Home() {

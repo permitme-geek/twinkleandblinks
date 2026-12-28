@@ -1,16 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { OilGasIcon, BankIcon, FintechIcon, GovContractorIcon, GlobalEnterpriseIcon } from "@/components/icons";
 import Reveal from "@/components/Reveal";
 
 const description =
   "Twinkle and Blink Services is a boutique intelligence and compliance consulting firm founded in Nigeria and operating from Europe — practitioner-led data governance, regulatory compliance, and AML/CFT advisory for organisations across Africa.";
 
-export const metadata: Metadata = {
-  title: "About Us",
-  description,
-  alternates: { canonical: "/about" },
-  openGraph: { url: "/about", title: "About Twinkle and Blink Services", description },
-};
+export const metadata: Metadata = pageMetadata("/about", "About Us", description);
 
 const PERSONAS = [
   {
@@ -35,7 +31,7 @@ const PERSONAS = [
     title: "The multi-agency contractor",
     role: "CFO or Compliance Director at a government contractor",
     Icon: GovContractorIcon,
-    body: "NUPRC, NIMASA, and the Ministry of Finance each want something different from you, on different timelines. We consolidate that into one reporting calendar you can actually run against.",
+    body: "Procurement, tax, pension, and sector regulators each want something different from you, on different timelines. We consolidate that into one reporting calendar you can actually run against.",
   },
   {
     title: "The global entrant",
@@ -52,7 +48,7 @@ const DIFFERENTIATORS = [
   },
   {
     title: "Africa-rooted, Europe-anchored",
-    body: "Operating from Italy with Nigerian market expertise, we bridge international compliance standards and local regulatory realities — a combination no purely local or purely international firm can match.",
+    body: "With a European presence and Nigerian market expertise, we bridge international compliance standards and local regulatory realities — a combination no purely local or purely international firm can match.",
   },
   {
     title: "Intelligence-first approach",
